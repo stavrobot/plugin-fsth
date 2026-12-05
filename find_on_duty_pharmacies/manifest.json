@@ -1,0 +1,19 @@
+{
+  "name": "find_on_duty_pharmacies",
+  "description": "List the on-duty pharmacies that the Pharmacists' Association of Thessaloniki (efimeries.fsth.gr) publishes for a date, optionally filtered to the ones open at a given time. Returns them grouped by the site's sections, each with the section heading and the pharmacies (area, name, address, phone, maps_url). Times are Greek local time. The list contains only on-duty pharmacies: during normal shop hours (roughly 08:00 to 15:00 on weekdays) most pharmacies are open and are not listed, so an empty result at such a time does not mean that no pharmacy is open. Without a time, every section of that date is returned. With a time, only the sections open at that time are returned; pharmacies on overnight duty before the morning shift change come from the previous day's list and keep that date in their section.",
+  "entrypoint": "run.py",
+  "parameters": {
+    "date": {
+      "type": "string",
+      "description": "The date to look up, as YYYY-MM-DD. Required. The list is the one published for that calendar day."
+    },
+    "time": {
+      "type": "string",
+      "description": "The time to filter by, as HH:MM in Greek local time. Optional. When given, only sections open at that time are returned."
+    },
+    "area": {
+      "type": "string",
+      "description": "The area to look up, overriding the plugin's configured area. Optional. One of: Πολεοδομικό Συγκρότημα Θεσσαλονίκης, Πανόραμα-Πεύκα, Ασβεστοχώρι/Εξοχή-Χορτιάτης-Φίλυρο, Δήμος Βόλβης, Δήμος Δέλτα, Δήμος Θερμαϊκού, Δήμος Θέρμης, Δήμος Λαγκαδά, Δήμος Χαλκηδόνας, Δήμος Ωραιοκάστρου."
+    }
+  }
+}

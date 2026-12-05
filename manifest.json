@@ -1,0 +1,25 @@
+{
+  "name": "fsth",
+  "description": "A plugin for the on-duty pharmacy listings of the Pharmacists' Association of Thessaloniki (fsth.gr).",
+  "summary": "Find on-duty pharmacies in Thessaloniki via fsth.gr",
+  "config": {
+    "area": {
+      "description": "The area whose on-duty pharmacies are listed by default.",
+      "required": false,
+      "type": "select",
+      "options": [
+        "Πολεοδομικό Συγκρότημα Θεσσαλονίκης",
+        "Πανόραμα-Πεύκα",
+        "Ασβεστοχώρι/Εξοχή-Χορτιάτης-Φίλυρο",
+        "Δήμος Βόλβης",
+        "Δήμος Δέλτα",
+        "Δήμος Θερμαϊκού",
+        "Δήμος Θέρμης",
+        "Δήμος Λαγκαδά",
+        "Δήμος Χαλκηδόνας",
+        "Δήμος Ωραιοκάστρου"
+      ],
+      "default": "Πολεοδομικό Συγκρότημα Θεσσαλονίκης"
+    }
+  }
+}
